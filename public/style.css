@@ -1,0 +1,171 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background:#0f111a;
+    color:#c5c5c5;
+    padding:20px;
+}
+
+h1 {
+    color:#00ffea;
+    text-shadow:0 0 5px #00ffea;
+    font-size:2rem;
+    margin-bottom:5px;
+}
+
+p.description {
+    color:#999;
+    margin-bottom:20px;
+}
+
+/* Global system status */
+.global-status {
+    font-weight: 700;
+    font-size: 1.4rem;
+    text-align: center;
+    margin-bottom: 25px;
+    padding: 15px 20px;
+    border-radius: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    box-shadow: 0 0 15px rgba(0, 255, 234, 0.5);
+    background: #11121a; /* dark panel background */
+    color: #00ffea; /* default color */
+    border: 2px solid #00ffea;
+    transition: all 0.3s ease;
+}
+
+/* Status variants */
+.global-status.operational {
+    color: #00ff66;
+    border-color: #00ff66;
+    box-shadow: 0 0 20px #00ff66;
+}
+
+.global-status.partial {
+    color: #ffcc00;
+    border-color: #ffcc00;
+    box-shadow: 0 0 20px #ffcc00;
+}
+
+.global-status.down {
+    color: #ff3333;
+    border-color: #ff3333;
+    box-shadow: 0 0 20px #ff3333;
+}
+
+/* Monitor list */
+.monitor-list {
+    max-width:1000px;
+    margin:auto;
+}
+
+.item {display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#1d2634;
+    padding:15px 20px;
+    border-radius:12px;
+    margin-bottom:12px;
+    transition:transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .item:hover {
+    transform:scale(1.02);
+    box-shadow:0 0 20px #00ff66;
+}
+
+.badge {
+    min-width:60px;
+    text-align:center; 
+    font-weight:600;
+    border-radius:50px;
+    padding:0.3em 0.6em;
+    color:#fff;
+    margin-right:15px;
+}
+
+.service-name {
+    flex:1;
+    color:#00aaff;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.service-name:hover{
+    text-decoration:underline;
+}
+
+.type {
+    color:#0dcaf0;
+    font-size:0.85rem;
+    margin-right:15px;
+}
+
+/* HP bar */
+.hp-bar-big {
+    display:flex;
+    gap:3px;
+    height:25px;
+    overflow:hidden;
+    border-radius:5px;
+    flex-shrink:0;
+    width:50%;
+}
+
+.beat {flex:1;
+    border-radius:2px;
+    transition: transform 0.3s ease;
+    cursor:pointer;
+}
+
+.beat.online {
+    background-color:rgb(0,200,0);
+}
+
+.beat.offline {
+    background-color: rgb(255,0,0);
+}
+
+.beat:hover {
+    transform:scaleY(1.5);
+}
+
+/* Footer */
+footer {
+    text-align:center;
+    padding:1rem 0;
+    margin-top:20px;
+    border-top:1px solid #1f1f35;
+    color:#555;
+}
+
+.timer-footer {
+    margin-top:5px;
+    color:#0dcaf0;
+    font-weight:600;
+}
+
+.last-update-footer {
+    margin-top:3px;
+    color:#999;
+}
+
+/* Card status effects */
+.item.down:hover {
+    box-shadow: 0 0 20px #ff3333 !important; /* red glow if down */
+    transform: scale(1.02); /* same hover effect */
+}
+.item.up:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px #00ff66; /* green hover glow */
+}
+
+#footer-timer {
+    transition: all 0.3s ease;
+}
